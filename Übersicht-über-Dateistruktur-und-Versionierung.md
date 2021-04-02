@@ -2,6 +2,7 @@
 ## Übersicht der Dateistruktur
 Pfad | Dateiname | Sprache/Dateiformat
 -------------|-----------|-----------
+./ | FDM_Hausarbeit-Literatur.bib | BiBTeX Datenbank
 ./ | Hausarbeit_FDM_2021_LK.tex | LaTeX
 ./ | LICENSE | Repository License (Creative Commons Attribution Share Alike 4.0 International)
 ./ | README.md | Markdown 
@@ -9,6 +10,7 @@ Pfad | Dateiname | Sprache/Dateiformat
 ## Übersicht der Versionierung
 Commit | Datum | Betroffene Datei | Commit-Statement | Kommentar
 -------------|-----------|-----------|-----------|-----------
+[c1c6181efbcf4f3e9cbcfbd61a6e84b09cfa831e](../commit/c1c6181efbcf4f3e9cbcfbd61a6e84b09cfa831e) | 2021-04-02 | FDM_Hausarbeit-Literatur.bib | Add FDM_Hausarbeit-Literatur.bib via Upload | 
 [9ccd7b3c595038f62c6a011fa251f9302d6331f2](../commit/9ccd7b3c595038f62c6a011fa251f9302d6331f2) | 2021-04-02 | Hausarbeit_FDM_2021_LK.tex | Update Hausarbeit_FDM_2021_LK.tex | Beginn Einleitung und System-Umgebung, Ergänzung Literaturverzeichnis
 [61f08ea872c85e0fa05ebbc8eb7d099dd1658d5c](../commit/61f08ea872c85e0fa05ebbc8eb7d099dd1658d5c) | 2021-04-02 | Hausarbeit_FDM_2021_LK.tex | Create Hausarbeit_FDM_2021_LK.tex | Deckblatt, Linzenz, Gliederung als Ausgangs-Template für weitere Bearbeitung
 [360ac73975eef6816518cb2fa84b90a3da4f8587](../commit/360ac73975eef6816518cb2fa84b90a3da4f8587) | 2021-04-02 | README.md | Create README.md |
