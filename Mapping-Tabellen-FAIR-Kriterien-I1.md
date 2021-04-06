@@ -9,6 +9,24 @@ Patients | MARITAL | SNOMED CT | 365581002 | Finding of marital or partnership s
 Patients | RACE | SNOMED CT | 372148003 | Ethnic group (ethnic group) | (siehe unten)
 Patients | GENDER | SNOMED CT | 365873007 | Gender finding (finding) | (siehe unten)
 Patients | BIRTHPLACE | SNOMED CT | 169812000 | Place of birth (observable entity) | -
+Observations | DATE | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
+Observations | PATIENT | - | - | - | -
+Observations | CODE | LOINC (wo angegeben)| LOINC CODE | - | -
+Observations | CODE | SNOMED CT (wo kein LOINC) | 273249006 | Assessment scales (assessment scale) | (siehe unten)
+Observations | DESCRIPTION | LOINC | LOINC LONG COMMON NAME | - | -
+Observations | VALUE | LOINC | LOINC VALUE | - | -
+Observations | UNITS | LOINC | LOINC UNITS | - | -
+Conditions | START | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
+Conditions | STOP | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
+Conditions | CODE | SNOMED CT | SCTID | - | -
+Conditions | DESCRIPTION | SNOMED CT | SNOMED CT TERM | - | -
+Medications | START | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
+Medications | STOP | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
+Medications | CODE | RxNorm | RXCUI | - | -
+Medications | DESCRIPTION | RxNorm | RxNorm Full Name | - | -
+Medications | REASONCODE | SNOMED CT | SCTID | - | -
+Medications | REASONDESCRIPTION | SNOMED CT | SNOMED CT TERM | - | -
+
 
 ## Variablen
 ### Patients-MARITAL
@@ -33,3 +51,10 @@ Original-Variable | Terminologie | Code | Bezeichnung
 -------------|-----------|-----------|-----------
 F | SNOMED CT | 703118005 | Feminine gender (finding)
 M | SNOMED CT | 703117000 | Masculine gender (finding) 
+
+### Observations-CODE (wo kein LOINC angegeben)
+Original-Variable | Terminologie | Code | Bezeichnung
+-------------|-----------|-----------|-----------
+DALY | SNOMED CT | 273249006 | Assessment scales (assessment scale)
+QALY | SNOMED CT | 273724008 | Quality adjusted life years (assessment scale) 
+QOLS | SNOMED CT | 273725009 | Quality of life scale (assessment scale) 
