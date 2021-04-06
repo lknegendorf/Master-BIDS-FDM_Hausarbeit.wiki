@@ -24,6 +24,7 @@ Medications | START | SNOMED CT | 410672004 | Date property (qualifier value) | 
 Medications | STOP | SNOMED CT | 410672004 | Date property (qualifier value) | ISO 8601
 Medications | CODE | RxNorm | RXCUI | - | -
 Medications | DESCRIPTION | RxNorm | RxNorm Full Name | - | -
+Medications | DISPENSES | - | - | - | integer value
 Medications | REASONCODE | SNOMED CT | SCTID | - | -
 Medications | REASONDESCRIPTION | SNOMED CT | SNOMED CT TERM | - | -
 
