@@ -40,7 +40,7 @@ S | SNOMED CT | 125681006 | Single person (finding)
 Original-Variable | Terminologie | Code | Bezeichnung
 -------------|-----------|-----------|-----------
 Alien | - | - | - 
-asien | SNOMED CT | 315280000 | Asian - ethnic group (ethnic group)  
+asian | SNOMED CT | 315280000 | Asian - ethnic group (ethnic group)  
 black | SNOMED CT | 315240009 | Black - ethnic group (ethnic group) 
 native | SNOMED CT | 66920001 | Amerind (ethnic group) 
 w | - | - | -
