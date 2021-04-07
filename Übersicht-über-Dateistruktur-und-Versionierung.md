@@ -16,6 +16,7 @@ Pfad | Dateiname | Sprache/Dateiformat
 ## Übersicht der Versionierung
 Commit | Datum | Betroffene Datei | Commit-Statement | Kommentar
 -------------|-----------|-----------|-----------|-----------
+[c1395897fab84a2617283f9745994cf6779e6862](../commit/c1395897fab84a2617283f9745994cf6779e6862) | 2021-04-07 | Hausarbeit_FDM_2021_LK.tex | Update Hausarbeit_FDM_2021_LK.tex |
 [253391b1ea98fce8a7b8e88e44f4764fcdcbd62b](../commit/253391b1ea98fce8a7b8e88e44f4764fcdcbd62b) | 2021-04-07 | Metadata_Items_Hausarbeit_Datensatz_COVID19_LK_v4.markdown | Rename Metadata_Items_Hausarbeit_Datensatz_COVID19_LK_v4.markdown to … | …Metadata_Items_Hausarbeit_Datensatz_COVID19_LK_v5.markdown
 [901eb29337d158c0b44de7ec90200dec12a28061](../commit/901eb29337d158c0b44de7ec90200dec12a28061) | 2021-04-07 | Metadata_Dataset_Hausarbeit_Datensatz_COVID19_LK_v4.xml | Rename Metadata_Dataset_Hausarbeit_Datensatz_COVID19_LK_v3_VORLAUEFIG… | ….xml to Metadata_Dataset_Hausarbeit_Datensatz_COVID19_LK_v4.xml
 [59a2b3518a1b4cecc28ac1874e92cb4775e1df6f](../commit/59a2b3518a1b4cecc28ac1874e92cb4775e1df6f) | 2021-04-07 | FDM_Hausarbeit-Literatur.bib | Update FDM_Hausarbeit-Literatur.bib |
